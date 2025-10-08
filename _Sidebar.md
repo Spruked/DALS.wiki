@@ -10,3 +10,4 @@
 - [[Changelog]]
 - [[FAQ]]
 - [[Glossary]]
+- [[About the Founder]]
